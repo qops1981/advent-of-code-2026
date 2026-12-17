@@ -2,7 +2,7 @@
 
 input = File.read("../#{ARGV[0]}").split("\n").first.chars
 
-class Day01
+class Day02
 
   WAYPOINT_PATTERN = "roygbv".chars.freeze
 
@@ -61,8 +61,8 @@ class Day01
   end
 end
 
-puzzel = Day01.new(input.dup)
+puzzel = Day02.new(input.dup)
 
-printf("%s: Day 01, Part 01, Value (%d)\n", ARGV[0].capitalize, puzzel.part_1)
+printf("%s: Day 02, Part 01, Value (%d)\n", ARGV[0].capitalize, puzzel.part_1)
 
-printf("%s: Day 01, Part 02, Value (%d)\n", ARGV[0].capitalize, puzzel.part_2)
+printf("%s: Day 02, Part 02, Value (%d)\n", ARGV[0].capitalize, puzzel.part_2)
